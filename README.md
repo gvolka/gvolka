@@ -29,3 +29,7 @@ DATA      : Qdrant · Supabase · MySQL
 3D        : Rhino · Grasshopper · Unity
 INTERESTS : RAG · LLM tooling · Evals · SubD modelling · Generative design
 ```
+
+## `$ ./github-activity.sh`
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gvolka/gvolka/output/snake-dark.svg"><img width="100%" alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/gvolka/gvolka/output/snake-light.svg"></picture>

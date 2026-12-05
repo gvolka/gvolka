@@ -18,3 +18,14 @@
 <a href="https://github.com/gvolka/terra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/terra-dark.svg"><img width="49%" alt="Terra: Fills a site with modular tiles using wave function collapse." src="assets/terra-light.svg"></picture></a>
 <a href="https://github.com/gvolka/Bulge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bulge-dark.svg"><img width="49%" alt="Bulge: Grasshopper plugin with extra sliders, canvas styles, maths and list tools." src="assets/bulge-light.svg"></picture></a>
 </p>
+
+## `$ ./technologies.sh`
+
+```text
+LANGUAGES : Python · TypeScript · JavaScript · C#
+FRONTEND  : React · Vite · Three.js · Tailwind CSS · Chakra UI
+BACKEND   : FastAPI · Django REST Framework
+DATA      : Qdrant · Supabase · MySQL
+3D        : Rhino · Grasshopper · Unity
+INTERESTS : RAG · LLM tooling · Evals · SubD modelling · Generative design
+```

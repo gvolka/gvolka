@@ -8,8 +8,6 @@
 
 </div>
 
-## `$ ./projects.sh --featured`
-
 <p align="center">
 <a href="https://github.com/gvolka/subdi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/subdi-dark.svg"><img width="49%" alt="SubDi: SubD modeller in the browser, with Rhino style views and Maya style editing." src="assets/subdi-light.svg"></picture></a>
 <a href="https://github.com/gvolka/llm-gateway"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/llm-gateway-dark.svg"><img width="49%" alt="llmgate: Command line LLM gateway. If one provider fails, the next one is tried." src="assets/llm-gateway-light.svg"></picture></a>
@@ -19,8 +17,6 @@
 <a href="https://github.com/gvolka/Bulge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bulge-dark.svg"><img width="49%" alt="Bulge: Grasshopper plugin with extra sliders, canvas styles, maths and list tools." src="assets/bulge-light.svg"></picture></a>
 </p>
 
-## `$ ./technologies.sh`
-
 ```text
 LANGUAGES : Python · TypeScript · JavaScript · C#
 FRONTEND  : React · Vite · Three.js · Tailwind CSS · Chakra UI
@@ -29,7 +25,5 @@ DATA      : Qdrant · Supabase · MySQL
 3D        : Rhino · Grasshopper · Unity
 INTERESTS : RAG · LLM tooling · Evals · SubD modelling · Generative design
 ```
-
-## `$ ./github-activity.sh`
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gvolka/gvolka/output/snake-dark.svg"><img width="100%" alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/gvolka/gvolka/output/snake-light.svg"></picture>

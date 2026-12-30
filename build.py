@@ -347,7 +347,7 @@ if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     SHAPE = shape_frames()
     for name, theme in THEMES.items():
-        (OUT / f"hero-{name}.svg").write_text(hero(theme), encoding="utf-8")
+        (OUT / f"banner-{name}.svg").write_text(hero(theme), encoding="utf-8")
         for p in PROJECTS:
             (OUT / f"{p[0].lower()}-{name}.svg").write_text(card(p, theme), encoding="utf-8")
     print("wrote", len(list(OUT.glob("*.svg"))), "files")

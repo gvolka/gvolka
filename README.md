@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img width="100%" alt="GV, Software Developer and Forward Deployed AI Engineer" src="assets/hero-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img width="100%" alt="GV, Software Developer and Forward Deployed AI Engineer" src="assets/banner-light.svg"></picture>
 
 <div align="center">
 

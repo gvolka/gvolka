@@ -13,13 +13,4 @@
 <a href="https://github.com/gvolka/llm-gateway"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/llm-gateway-dark.svg"><img width="49%" alt="llmgate: Command line LLM gateway. If one provider fails, the next one is tried." src="assets/llm-gateway-light.svg"></picture></a>
 </p>
 
-```text
-LANGUAGES : Python · TypeScript · JavaScript · C#
-FRONTEND  : React · Vite · Three.js · Tailwind CSS · Chakra UI
-BACKEND   : FastAPI · Django REST Framework
-DATA      : Qdrant · Supabase · MySQL
-3D        : Rhino · Grasshopper · Unity
-INTERESTS : RAG · LLM tooling · Evals · SubD modelling · Generative design
-```
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gvolka/gvolka/output/snake-dark.svg"><img width="100%" alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/gvolka/gvolka/output/snake-light.svg"></picture>

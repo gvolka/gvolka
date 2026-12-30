@@ -7,7 +7,7 @@ from pathlib import Path
 OUT = Path(__file__).parent / "assets"
 USER = "gvolka"
 
-TITLE = "Software Developer | AI + 3D Tools"
+TITLE = "Software Developer | Forward Deployed AI Engineer"
 INFO = [
     ("CORE.TOOLCHAIN", [
         ("Languages", "Python / TypeScript / JavaScript / C#"),
